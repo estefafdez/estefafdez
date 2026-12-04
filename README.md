@@ -41,3 +41,5 @@
 [![Portfolio Badge](https://img.shields.io/badge/portfolio-web-blue?style=flat&link=https://estefafdez.com/)](https://estefafdez.com/)
 
 ## 📈 My Stats: <a href="https://github.com/estefafdez"> <img src="https://komarev.com/ghpvc/?username=estefafdez&label=Profile+Views&color=2e8b57&style=flat" /></a>
+
+[![@estefafdez's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=estefafdez&theme=3)](https://git-wrapped.com/2026/estefafdez)
